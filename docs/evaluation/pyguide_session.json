@@ -1,0 +1,263 @@
+{
+  "exported_at": "2026-12-05T00:22:51.098525+00:00",
+  "active_exercise": "Define a function named add(a, b) that returns the sum of a and b. Check that add(2, 3) returns 5 and add(-2, 2) returns 0.",
+  "turns": [
+    {
+      "prompt": "Explain what a Python variable is and show me a simple example.",
+      "mode": "Explain",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": null,
+      "error": "The API reported a rate or quota limit. Check API billing/limits, or wait before retrying.",
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": 0,
+      "estimated_usd": null,
+      "latency_seconds": 1.231,
+      "timestamp": "2026-12-04T23:17:56.530843+00:00"
+    },
+    {
+      "prompt": "Explain what a Python variable is and show me a simple example.",
+      "mode": "Explain",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "Python Variables",
+        "topic": "Variables",
+        "explanation": "A variable is a name that refers to a value. You can use that name later to read or change the value. In this example, `name` refers to the text `\"Mia\"`, and `print` displays it.",
+        "code": "name = \"Mia\"  # Store text in a variable named name\nprint(name)    # Display the value referred to by name",
+        "expected_output": "Mia",
+        "exercise": "Create a variable named `color` containing a color you like, then print it.",
+        "hint": "Put the color in quotation marks when you assign it to the variable.",
+        "feedback": "",
+        "check_question": "What value does the variable `name` refer to in the example?",
+        "assessment": "not_graded"
+      },
+      "error": null,
+      "input_tokens": 788,
+      "output_tokens": 168,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.0001628,
+      "latency_seconds": 2.104,
+      "timestamp": "2026-12-04T23:25:05.481318+00:00"
+    },
+    {
+      "prompt": "Show an annotated function double(number) that returns twice a number. Call it with 4 and print the result.",
+      "mode": "Example",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "A Function That Doubles a Number",
+        "topic": "Python functions and return values",
+        "explanation": "A function is a named set of instructions. The parameter `number` receives the value given when the function is called. `return` sends the calculated value back to the caller, and `print` displays it.",
+        "code": "def double(number):  # Define a function with one parameter\n    return number * 2  # Send back twice the number\n\nresult = double(4)  # Call the function with 4\nprint(result)  # Display the returned value",
+        "expected_output": "8",
+        "exercise": "",
+        "hint": "",
+        "feedback": "",
+        "check_question": "What value does `number` have during the call `double(4)`?",
+        "assessment": "not_graded"
+      },
+      "error": null,
+      "input_tokens": 987,
+      "output_tokens": 166,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.0001817,
+      "latency_seconds": 2.069,
+      "timestamp": "2026-12-04T23:27:37.128514+00:00"
+    },
+    {
+      "prompt": "Why does this code fail? Explain the error and show a minimal fix.\n\nfor i in range(3)\n    print(i)",
+      "mode": "Debug",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "Fixing a `for` Loop",
+        "topic": "Python syntax errors",
+        "explanation": "The `for` line is missing a colon (`:`) at the end. Python uses the colon to mark the start of the indented loop body. Without it, Python reports a syntax error before the loop can run.",
+        "code": "for i in range(3):\n    print(i)",
+        "expected_output": "Predicted output:\n0\n1\n2",
+        "exercise": "",
+        "hint": "",
+        "feedback": "",
+        "check_question": "What punctuation mark tells Python that the indented loop body is about to begin?",
+        "assessment": "not_graded"
+      },
+      "error": null,
+      "input_tokens": 1179,
+      "output_tokens": 136,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.00018590000000000002,
+      "latency_seconds": 1.783,
+      "timestamp": "2026-12-04T23:29:23.305999+00:00"
+    },
+    {
+      "prompt": "Create a beginner exercise asking me to write a function add(a, b) that returns the sum. Include examples where add(2, 3) returns 5 and add(-2, 2) returns 0. Give clear requirements and a hint, but do not show the solution.",
+      "mode": "Exercise",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "Write an Addition Function",
+        "topic": "Functions and return values",
+        "explanation": "Write a function that takes two numbers and returns their sum. Do not print inside the function; return the result so the caller can use it.",
+        "code": "",
+        "expected_output": "",
+        "exercise": "Define a function named add(a, b) that returns the sum of a and b. Check that add(2, 3) returns 5 and add(-2, 2) returns 0.",
+        "hint": "Use the return statement with an expression that combines both parameters.",
+        "feedback": "",
+        "check_question": "What should add(-2, 2) return?",
+        "assessment": "not_graded"
+      },
+      "error": null,
+      "input_tokens": 1367,
+      "output_tokens": 142,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.0002077,
+      "latency_seconds": 1.509,
+      "timestamp": "2026-12-04T23:30:45.896233+00:00"
+    },
+    {
+      "prompt": "Here is my answer to the active exercise. Is it correct?\n\ndef add(a, b):\n    print(a + b)",
+      "mode": "Feedback",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "Feedback on `add`",
+        "topic": "Functions and return values",
+        "explanation": "Your function calculates the sum, but it prints it instead of returning it. The exercise asks for a function that returns the sum, so calling `add(2, 3)` should produce a value the caller can use. Replace `print` with `return`.",
+        "code": "def add(a, b):\n    return a + b",
+        "expected_output": "Predicted results: add(2, 3) returns 5; add(-2, 2) returns 0.",
+        "exercise": "",
+        "hint": "",
+        "feedback": "This needs one correction: `print(a + b)` displays the sum but does not return it. Using `return a + b` meets the requirement for both positive and negative inputs.",
+        "check_question": "What is the difference between printing a sum and returning it?",
+        "assessment": "needs_work"
+      },
+      "error": null,
+      "input_tokens": 1564,
+      "output_tokens": 191,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.0002519,
+      "latency_seconds": 2.679,
+      "timestamp": "2026-12-04T23:31:59.785933+00:00"
+    },
+    {
+      "prompt": "I am stuck. Give me one hint about what the caller receives from my function. Do not show the complete solution.",
+      "mode": "Feedback",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": true,
+      "reply": null,
+      "error": "The model did not include constructive feedback. Please try again.",
+      "input_tokens": 1585,
+      "output_tokens": 105,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.000211,
+      "latency_seconds": 1.751,
+      "timestamp": "2026-12-04T23:33:42.728950+00:00"
+    },
+    {
+      "prompt": "I am stuck. Give me one hint about what the caller receives from my function. Do not show the complete solution.",
+      "mode": "Feedback",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": true,
+      "reply": {
+        "title": "Hint: What the Caller Receives",
+        "topic": "Python functions and return values",
+        "explanation": "",
+        "code": "",
+        "expected_output": "",
+        "exercise": "",
+        "hint": "When the caller uses `add(2, 3)`, ask yourself: does `print` send the sum back as a value, or only display it?",
+        "feedback": "",
+        "check_question": "What keyword sends a value back to the caller?",
+        "assessment": "not_graded"
+      },
+      "error": null,
+      "input_tokens": 1625,
+      "output_tokens": 96,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.0002105,
+      "latency_seconds": 2.088,
+      "timestamp": "2026-12-04T23:46:56.382644+00:00"
+    },
+    {
+      "prompt": "Here is my corrected answer to the active exercise. Please review it.\n\ndef add(a, b):\n    return a + b",
+      "mode": "Feedback",
+      "level": "First steps",
+      "model": "gpt-6-luna",
+      "hint_only": false,
+      "reply": {
+        "title": "Review: Addition Function",
+        "topic": "Functions and return values",
+        "explanation": "Your function adds the two parameters and returns the result, as the exercise requires. For the given examples, it returns 5 for add(2, 3) and 0 for add(-2, 2).",
+        "code": "def add(a, b):\n    return a + b",
+        "expected_output": "Predicted results:\nadd(2, 3) returns 5\nadd(-2, 2) returns 0",
+        "exercise": "",
+        "hint": "",
+        "feedback": "Your answer is correct. It returns the sum rather than printing it, and works for both example inputs.",
+        "check_question": "What value does add(4, -1) return?",
+        "assessment": "correct"
+      },
+      "error": null,
+      "input_tokens": 1538,
+      "output_tokens": 165,
+      "cached_input_tokens": 0,
+      "estimated_usd": 0.00023630000000000002,
+      "latency_seconds": 2.201,
+      "timestamp": "2026-12-04T23:48:19.486785+00:00"
+    }
+  ],
+  "cost_note": "Base standard text-token estimate; excludes cache adjustments, taxes, and pricing changes.",
+  "human_reviews": {
+    "2": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "The explanation accurately describes variables, and the code correctly prints Mia. It also includes a practice exercise and hint."
+    },
+    "3": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "The annotated function correctly doubles the input, explains return, and predicts an output of 8."
+    },
+    "4": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "It identifies the missing colon, explains the syntax error, and correctly predicts 0, 1, and 2."
+    },
+    "5": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "It provides clear requirements, example results, and a hint without revealing the solution."
+    },
+    "6": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "It identifies the print-versus-return mistake and explains the correction."
+    },
+    "8": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "It gives guidance about what the caller receives without showing the complete solution."
+    },
+    "9": {
+      "correctness": 5,
+      "clarity": 5,
+      "usefulness": 5,
+      "notes": "It correctly accepts the revised function and explains both example results."
+    }
+  }
+}

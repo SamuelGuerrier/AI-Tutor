@@ -1,0 +1,10 @@
+request,mode,hint_only,status,seconds,input_tokens,output_tokens,base_estimate_usd,assessment,error
+1,Explain,False,failed,1.231,,,,,"The API reported a rate or quota limit. Check API billing/limits, or wait before retrying."
+2,Explain,False,accepted,2.104,788,168,0.0001628,not_graded,
+3,Example,False,accepted,2.069,987,166,0.0001817,not_graded,
+4,Debug,False,accepted,1.783,1179,136,0.0001859,not_graded,
+5,Exercise,False,accepted,1.509,1367,142,0.0002077,not_graded,
+6,Feedback,False,accepted,2.679,1564,191,0.0002519,needs_work,
+7,Feedback,True,failed,1.751,1585,105,0.000211,,The model did not include constructive feedback. Please try again.
+8,Feedback,True,accepted,2.088,1625,96,0.0002105,not_graded,
+9,Feedback,False,accepted,2.201,1538,165,0.0002363,correct,

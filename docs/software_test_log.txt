@@ -1,0 +1,59 @@
+test_chat_adds_a_response_and_updates_metrics (test_app.InterfaceTests.test_chat_adds_a_response_and_updates_metrics) ... 2026-12-04 18:37:36.260 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_error_is_visible_without_successful_progress (test_app.InterfaceTests.test_error_is_visible_without_successful_progress) ... 2026-12-04 18:37:37.204 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_exercise_and_feedback_share_the_task (test_app.InterfaceTests.test_exercise_and_feedback_share_the_task) ... 2026-12-04 18:37:37.308 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_hint_only_feedback_displays_hint_and_keeps_active_task (test_app.InterfaceTests.test_hint_only_feedback_displays_hint_and_keeps_active_task) ... 2026-12-04 18:37:37.473 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-04 18:37:37.473 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_human_review_is_saved_only_after_submit (test_app.InterfaceTests.test_human_review_is_saved_only_after_submit) ... 2026-12-04 18:37:37.609 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_missing_key_renders_without_crashing_and_disables_chat (test_app.InterfaceTests.test_missing_key_renders_without_crashing_and_disables_chat) ... 2026-12-04 18:37:37.727 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_new_session_clears_history_exercise_and_reviews (test_app.InterfaceTests.test_new_session_clears_history_exercise_and_reviews) ... 2026-12-04 18:37:37.806 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-04 18:37:37.806 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-04 18:37:37.806 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_api_failures_are_actionable_and_do_not_leak_details (test_core.EngineTests.test_api_failures_are_actionable_and_do_not_leak_details) ... ok
+test_context_retained_and_untrusted_roles_dropped (test_core.EngineTests.test_context_retained_and_untrusted_roles_dropped) ... ok
+test_empty_or_oversized_input_rejected_before_api (test_core.EngineTests.test_empty_or_oversized_input_rejected_before_api) ... ok
+test_exercise_solution_is_withheld (test_core.EngineTests.test_exercise_solution_is_withheld) ... ok
+test_extra_schema_fields_are_rejected (test_core.EngineTests.test_extra_schema_fields_are_rejected) ... ok
+test_feedback_requires_constructive_text (test_core.EngineTests.test_feedback_requires_constructive_text) ... ok
+test_hint_only_feedback_accepts_guidance_in_hint_field (test_core.EngineTests.test_hint_only_feedback_accepts_guidance_in_hint_field) ... ok
+test_hint_only_feedback_rejects_missing_guidance (test_core.EngineTests.test_hint_only_feedback_rejects_missing_guidance) ... ok
+test_hint_only_feedback_still_withholds_code_solutions (test_core.EngineTests.test_hint_only_feedback_still_withholds_code_solutions) ... ok
+test_hint_only_with_solution_is_withheld (test_core.EngineTests.test_hint_only_with_solution_is_withheld) ... ok
+test_incomplete_response_still_records_usage (test_core.EngineTests.test_incomplete_response_still_records_usage) ... ok
+test_invalid_json_is_not_shown_as_response (test_core.EngineTests.test_invalid_json_is_not_shown_as_response) ... ok
+test_missing_key_gives_actionable_error (test_core.EngineTests.test_missing_key_gives_actionable_error) ... ok
+test_nonfeedback_cannot_grade (test_core.EngineTests.test_nonfeedback_cannot_grade) ... ok
+test_structured_api_request_and_accounting (test_core.EngineTests.test_structured_api_request_and_accounting) ... ok
+test_unsolved_exercise_contract (test_core.EngineTests.test_unsolved_exercise_contract) ... ok
+test_code_without_intent_defaults_debug (test_core.RoutingTests.test_code_without_intent_defaults_debug) ... ok
+test_concept_with_def_is_not_debug (test_core.RoutingTests.test_concept_with_def_is_not_debug) ... ok
+test_error_takes_priority_over_explain (test_core.RoutingTests.test_error_takes_priority_over_explain) ... ok
+test_example_intent (test_core.RoutingTests.test_example_intent) ... ok
+test_exercise_request_with_code_keyword (test_core.RoutingTests.test_exercise_request_with_code_keyword) ... ok
+test_explicit_mode_overrides_heuristic (test_core.RoutingTests.test_explicit_mode_overrides_heuristic) ... ok
+test_followup_hint_preserves_exercise (test_core.RoutingTests.test_followup_hint_preserves_exercise) ... ok
+test_review_takes_priority_over_code (test_core.RoutingTests.test_review_takes_priority_over_code) ... ok
+test_unknown_mode_rejected (test_core.RoutingTests.test_unknown_mode_rejected) ... ok
+test_api_key_never_in_export (test_core.StateAndEvaluationTests.test_api_key_never_in_export) ... ok
+test_cost_is_unknown_for_unknown_model (test_core.StateAndEvaluationTests.test_cost_is_unknown_for_unknown_model) ... ok
+test_failed_turn_does_not_pollute_history (test_core.StateAndEvaluationTests.test_failed_turn_does_not_pollute_history) ... ok
+test_format_checks_do_not_claim_semantic_correctness (test_core.StateAndEvaluationTests.test_format_checks_do_not_claim_semantic_correctness) ... ok
+test_history_is_bounded (test_core.StateAndEvaluationTests.test_history_is_bounded) ... ok
+test_live_hint_checks_accept_a_hint_without_a_feedback_section (test_core.StateAndEvaluationTests.test_live_hint_checks_accept_a_hint_without_a_feedback_section) ... ok
+test_live_hint_checks_require_actual_guidance (test_core.StateAndEvaluationTests.test_live_hint_checks_require_actual_guidance) ... ok
+test_negative_and_nonfinite_prices_rejected (test_core.StateAndEvaluationTests.test_negative_and_nonfinite_prices_rejected) ... ok
+test_only_exercise_mode_sets_active_task (test_core.StateAndEvaluationTests.test_only_exercise_mode_sets_active_task) ... ok
+test_partial_review_rejected (test_core.StateAndEvaluationTests.test_partial_review_rejected) ... ok
+test_token_display_handles_unknown_model_and_special_text (test_core.StateAndEvaluationTests.test_token_display_handles_unknown_model_and_special_text) ... ok
+test_unreviewed_rows_not_averaged_as_zero (test_core.StateAndEvaluationTests.test_unreviewed_rows_not_averaged_as_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 1.649s
+
+OK

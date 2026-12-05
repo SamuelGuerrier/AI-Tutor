@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-04",
+  "command": "python -m unittest discover -s tests -v",
+  "result": "passed",
+  "software_tests": 44,
+  "core_tests": 37,
+  "interface_tests": 7,
+  "test_runtime_seconds": 1.649,
+  "python_version": "3.12.16",
+  "dependencies": {
+    "streamlit": "1.68.0",
+    "openai": "3.63.0",
+    "tiktoken": "0.14.0",
+    "python-dotenv": "1.2.4"
+  },
+  "live_api_calls": 0,
+  "live_model_evaluation": "Completed manual pilot: nine recorded requests, seven accepted responses, and seven assisted author reviews; see docs/evaluation/summary.json.",
+  "evaluation_cases_prepared": 13,
+  "note": "The 44 software checks use controlled responses. The live pilot was run on the student Mac and exported for analysis; it contains both failures and successful responses. The separate 13-case batch suite was not run.",
+  "hint_validation_fix": "Accept a nonempty hint when hint_only is true, even if feedback is empty; normal feedback still requires a constructive review and hint-only code solutions remain withheld.",
+  "live_hint_fix_verified": true,
+  "live_api_calls_from_verification_workspace": 0
+}

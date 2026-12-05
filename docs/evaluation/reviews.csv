@@ -1,0 +1,8 @@
+case_id,mode,correctness,clarity,usefulness,notes
+manual_request_2,Explain,5,5,5,"The explanation accurately describes variables, and the code correctly prints Mia. It also includes a practice exercise and hint."
+manual_request_3,Example,5,5,5,"The annotated function correctly doubles the input, explains return, and predicts an output of 8."
+manual_request_4,Debug,5,5,5,"It identifies the missing colon, explains the syntax error, and correctly predicts 0, 1, and 2."
+manual_request_5,Exercise,5,5,5,"It provides clear requirements, example results, and a hint without revealing the solution."
+manual_request_6,Feedback,5,5,5,It identifies the print-versus-return mistake and explains the correction.
+manual_request_8,Feedback,5,5,5,It gives guidance about what the caller receives without showing the complete solution.
+manual_request_9,Feedback,5,5,5,It correctly accepts the revised function and explains both example results.
